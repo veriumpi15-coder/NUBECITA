@@ -1,6 +1,6 @@
 * {
     margin: 0;
-    padding: 0;
+    padding: 20px;
 }
 
 html {
@@ -8,6 +8,7 @@ html {
 }
 
 body {
+    padding: 10px;
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #fffafc;
@@ -190,7 +191,7 @@ a {
     font-size: 30px; 
     color: #8f526b;
     font-weight: bold;
-    margin-botton: 25px;
+    margin-bottom: 25px;
 }
 .sobre-mi p {
     color: #555;
@@ -253,7 +254,14 @@ a {
     transform: scale(1.03);
 }
 
-//*USTEDES*//
+/*USTEDES*/
+
+.h1 { 
+    text-align: center;
+font-size: 30px; 
+padding: 20px 0;
+background-color:#51434a;}
+
 .ustedes {
   display: flex;
   flex-direction: row;
@@ -266,15 +274,14 @@ a {
 }
 
 .ustedes .card {
-  flex: 1;
+  flex: center;
 }
 
 
 .card:hover {
-  transform: translateY(-4px);
+  
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
 }
-
 .card-body {
   padding: 24px;
   line-height: 1.6;
